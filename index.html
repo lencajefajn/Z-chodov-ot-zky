@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>otázka dne ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+  <div class="decor decor-one">✿</div><div class="decor decor-two">✧</div>
+  <main class="shell">
+    <header class="top"><a class="brand" href="./">otázka dne <span>♡</span></a><a href="#archiv" class="nav-link">archiv ↓</a></header>
+    <section class="hero">
+      <div class="eyebrow"><span class="dot"></span> MALÝ DENNÍ RITUÁL <span aria-hidden="true">✷</span></div>
+      <h1>Jedna otázka.<br><em>Spousta příběhů.</em></h1>
+      <p class="intro">Každý den jedna malá otázka pro naši partu. Odpověz a pak nakoukni, co se honí hlavou ostatním. ✨</p>
+    </section>
+    <section class="question-card">
+      <div class="card-top"><span id="question-date" class="date">DNES</span><span class="sparkle">✳</span></div>
+      <h2 id="question-text">Načítám dnešní otázku…</h2>
+      <div id="answer-area">
+        <label for="nickname">Tvoje přezdívka</label>
+        <input id="nickname" maxlength="32" placeholder="Třeba malina_22">
+        <label for="answer">Tvoje odpověď</label>
+        <textarea id="answer" maxlength="1200" rows="4" placeholder="Napiš, co tě napadne…"></textarea>
+        <button id="submit" class="primary">Odeslat odpověď <span>↗</span></button>
+        <p class="hint">Odpovědi ostatních se ti ukážou až po odeslání té tvé.</p>
+      </div>
+      <div id="results" class="hidden">
+        <div class="success">♡ Tvoje odpověď je uložená. Díky!</div>
+        <h3>Co napsali ostatní</h3>
+        <div id="answer-list" class="answer-list"></div>
+      </div>
+      <p id="message" class="message" role="status"></p>
+    </section>
+    <section id="archiv" class="archive">
+      <div class="section-heading"><div><div class="eyebrow">MALÉ NÁVRATY</div><h2>Archiv otázek</h2></div><span class="archive-flower">✿</span></div>
+      <div id="archive-list" class="archive-list"><p class="muted">Načítám archiv…</p></div>
+    </section>
+    <footer>vytvořeno s láskou a trochou zvědavosti <span>♡</span></footer>
+  </main>
+  <script src="config.js"></script><script src="app.js"></script>
+</body></html>
